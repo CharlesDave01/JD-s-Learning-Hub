@@ -1,0 +1,59 @@
+/* style2.css */
+
+body {
+    background-color: #f0f0f0; /* Set a light background color */
+    font-family: Arial, sans-serif; /* Set a font for better readability */
+}
+
+main {
+    max-width: 400px; /* Adjust the max-width as needed */
+    margin: 20px auto; /* Center the form on the page */
+    padding: 20px;
+    background-color: #3498db; /* Set the background color to blue */
+    border-radius: 10px; /* Add rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Add a subtle box shadow */
+}
+
+.custom-file-upload {
+    display: inline-block;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #3498db; /* Set the button background color to blue */
+    color: #ffffff; /* Set the text color to white */
+    border-radius: 5px; /* Add rounded corners */
+}
+
+#file {
+    display: none;
+}
+
+#filename-display {
+    display: inline-block;
+    margin-left: 10px;
+    color: #333; /* Set the text color to a dark shade */
+}
+
+#subject,
+#tags,
+.upload-button {
+    margin-top: 10px;
+}
+
+#subject,
+#tags {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.upload-button {
+    display: inline-block;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #3498db; /* Set the button background color to blue */
+    color: #ffffff; /* Set the text color to white */
+    border: none;
+    border-radius: 5px; /* Add rounded corners */
+}
+
+
